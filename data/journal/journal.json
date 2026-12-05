@@ -171,6 +171,19 @@
   ],
   "articles": [
     {
+      "slug": "savsat",
+      "kicker": "Northeast",
+      "title": "Şavşat in autumn: wooden villages, mountain lakes and a waterfall trail.",
+      "excerpt": "Three days in Artvin's quiet corner at peak colour: Bazgiret and its waterfall, Rutav Lake, Balık Gölü, Tbeti Church and the Yavuzköy viewpoint, with a route, where to stay and what to eat.",
+      "read": "10 min read",
+      "date": "December 2026",
+      "author": "Show Me Türkiye",
+      "topic": "destinations",
+      "region": "black-sea",
+      "image": "https://img.showmeturkiye.com/blog/savsat/savsat-hero-alpenglow-autumn-village.jpg",
+      "alt": "Alpenglow on snowy peaks above golden poplars in Şavşat, Artvin"
+    },
+    {
       "slug": "formula-1-turkey-2027",
       "kicker": "Events",
       "title": "Formula 1 Turkey 2027: the Turkish Grand Prix travel guide.",
